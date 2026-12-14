@@ -1,0 +1,24 @@
+:root{
+  /* fundos e linhas */
+  --bg:#0A0908;
+  --panel:#0F0C0C;
+  --panel2:#1A1512;
+  --line:#33302C;
+
+  /* vermelhos */
+  --red:#B3283D;
+  --wine:#7A1B27;
+  --pink:#C97D84;
+  --hot:#D9505F;
+
+  /* textos */
+  --ink:#EDE9E3;
+  --ink2:#D9D4CC;
+  --mute:#8A8480;
+  --dim:#6B665F;
+
+  /* fontes */
+  --mono:'IBM Plex Mono',Consolas,Menlo,monospace;   /* voz do código */
+  --crt:'VT323',Consolas,monospace;                   /* voz da máquina */
+  --serif:'Instrument Serif',Georgia,serif;           /* voz do escritor */
+}

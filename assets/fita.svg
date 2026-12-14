@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 256" width="400" height="256" role="img" aria-label="Fita cassete">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=VT323&amp;family=Instrument+Serif:ital@1&amp;display=swap');
+    .reel{transform-box:fill-box;transform-origin:center;animation:spin 1.8s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+  </style>
+
+  <!-- corpo da fita -->
+  <rect x="2" y="2" width="396" height="252" rx="14" fill="#16110F" stroke="#33302C" stroke-width="2"/>
+  <!-- parafusos dos cantos -->
+  <circle cx="16" cy="16" r="4" fill="#33302C"/><circle cx="384" cy="16" r="4" fill="#33302C"/>
+  <circle cx="16" cy="240" r="4" fill="#33302C"/><circle cx="384" cy="240" r="4" fill="#33302C"/>
+
+  <!-- etiqueta -->
+  <rect x="26" y="22" width="348" height="150" rx="6" fill="#EDE9E3"/>
+  <rect x="26" y="22" width="348" height="28" rx="6" fill="#B3283D"/>
+  <rect x="26" y="40" width="348" height="10" fill="#B3283D"/>
+  <text x="40" y="43" font-family="VT323, monospace" font-size="22" fill="#EDE9E3">WN · LADO A</text>
+  <text x="360" y="43" text-anchor="end" font-family="VT323, monospace" font-size="22" fill="#EDE9E3">90</text>
+  <!-- nome do projeto (é este texto que muda em cada fita) -->
+  <text x="40" y="76" font-family="Instrument Serif, Georgia, serif" font-style="italic" font-size="26" fill="#0A0908">Pausa</text>
+  <line x1="40" y1="84" x2="360" y2="84" stroke="#0A0908" stroke-opacity=".25"/>
+
+  <!-- janela da fita -->
+  <rect x="92" y="96" width="216" height="64" rx="32" fill="#0A0908" stroke="#33302C"/>
+  <!-- rolos de fita magnética -->
+  <circle cx="140" cy="128" r="28" fill="#2A1C18"/>
+  <circle cx="260" cy="128" r="18" fill="#2A1C18"/>
+  <!-- carretéis (giram) -->
+  <g class="reel">
+    <circle cx="140" cy="128" r="15" fill="#D9D4CC"/>
+    <circle cx="140" cy="128" r="10" fill="none" stroke="#0A0908" stroke-width="6" stroke-dasharray="4 3.85"/>
+    <circle cx="140" cy="128" r="3" fill="#0A0908"/>
+  </g>
+  <g class="reel">
+    <circle cx="260" cy="128" r="15" fill="#D9D4CC"/>
+    <circle cx="260" cy="128" r="10" fill="none" stroke="#0A0908" stroke-width="6" stroke-dasharray="4 3.85"/>
+    <circle cx="260" cy="128" r="3" fill="#0A0908"/>
+  </g>
+
+  <!-- base trapezoidal -->
+  <path d="M70 254 L94 196 H306 L330 254" fill="#0F0C0C" stroke="#33302C" stroke-width="2"/>
+  <circle cx="130" cy="232" r="6" fill="#0A0908"/><circle cx="270" cy="232" r="6" fill="#0A0908"/>
+  <rect x="186" y="222" width="28" height="12" fill="#0A0908"/>
+</svg>

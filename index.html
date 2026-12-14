@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wellington Nery</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <header class="deckbar">
+        <a class="brand" href="#intro">WN://deck</a>
+        <nav aria-label="Seções">
+            <ul class="tracks">
+                <li>
+                    <a href="#intro">
+                        <span class="num_nav">01</span><span data-i18n="nav_intro">intro</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#fita">
+                        <span class="num_nav">02</span><span data-i18n="nav_fita">fita</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#alma">
+                        <span class="num_nav">03</span><span data-i18n="nav_alma">alma</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#ladob">
+                        <span class="num_nav">04</span><span data-i18n="nav_ladob">lado B</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#contato">
+                        <span class="num_nav">05</span><span data-i18n="nav_contato">contato</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="rec" aria-hidden="true">
+            <i></i>
+            <p>REC</p>
+            <span id="timecode">00:00:00:00</span>
+        </div>
+
+        <div class="lang" role="group" aria-label="Idioma">
+            <button data-lang="pt" aria-pressed="true">PT</button>
+            <button data-lang="en" aria-pressed="false">EN</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="intro" class="intro">
+            <div>
+                <div class="tag">
+                <span data-i18n="hero_tag">Estudante de Engenharia de Software </span> 
+                <span class="sep"></span>
+                <span class="uni">PUCPR</span>
+                </div>
+
+                <h1 class="glitch" data-text="Wellington Nery"></h1>
+                <div class="rail" aria-hidden="true">
+                    <i></i>
+                    <span></span>
+                    <i></i>
+                </div>
+                <p class="prompt">
+                    <b>></b>
+                    <span data-i18n="hero_line">status: lendo, programando e devendo um jogo pra mim mesmo</span>
+                    <span class="caret">_</span>
+                </p>
+                <p class="hero-sub" data-i18n-html="hero_sub">
+                    Passo mais tempo lendo do que deveria,
+                    escrevo de vez em quando e tenho mania de inventar coisas que ninguém pediu,
+                    de jogo a gambiarra com eletrônica, só pela vontade de ver funcionando.
+                    Mas o que mais me prende é descobrir de onde as coisas vieram e por que funcionam do jeito que funcionam. 
+                    Conforme as ideias foram ficando mais ambiciosas, 
+                    essa curiosidade foi parar na estrutura: como tudo aquilo se sustenta em pé. 
+                    É daí que vem meu interesse por 
+                    <em>arquitetura de software:</em>
+                    quanto maior a coisa que eu quero montar,
+                    mais importa o jeito como as peças se encaixam.
+                </p>
+                <div class="ctas">
+                    <a class="btn solid" href="#fita" data-i18n="cta1">▶ dar play na fita</a>
+                    <a class="btn" href="#contato" data-i18n="cta2">abrir transmissão</a>
+                </div>
+                <p class="loc">
+                    <b>$</b>
+                    <span data-i18n="loc">Curitiba, Brasil · disponível para remoto</span>
+                </p>
+            </div>
+
+            <aside class="deck reveal in" aria-label="Painel do deck">
+            <div class="deck-top">
+                <i></i>
+                <i></i>
+                <i></i>
+                <span class="nome-deck">wn-deck.sys</span>
+            </div>
+            <div class="deck-screen">
+                <dl>
+                    <dt class="d1k">STATUS</dt>
+                    <dd class="d1v">fita inserida</dd>
+                    <dt class="d2k">LADO</dt>
+                    <dd class="d2v">A · 90 MIN</dd>
+                    <dt class="d3k">FAIXA</dt>
+                    <dd id="deck-track">01 · Pausa</dd>
+                    <dt class="d4k">XXXX</dt>
+                    <dd class="d4v">XXXX</dd>
+                </dl>
+                <div class="vu" id="vu" aria-hidden="true">
+                    <span style="height: 10%"></span>
+                    <span style="height: 10%"></span>
+                    <span style="height: 10%"></span>
+                    <span style="height: 10%"></span>
+                    <span style="height: 10%"></span>
+                    <span style="height: 10%"></span>
+                    <span style="height: 10%"></span>
+                    <span style="height: 10%"></span>
+                    <span style="height: 10%"></span>
+                    <span style="height: 10%"></span>
+                    <span style="height: 10%"></span>
+                    <span style="height: 10%"></span>
+                    <span style="height: 10%"></span>
+                    <span style="height: 10%"></span>
+                    <span style="height: 10%"></span>
+                    <span style="height: 10%"></span>
+                    <span style="height: 10%"></span>
+                    <span style="height: 10%"></span>
+                </div>
+            </div>
+            </aside>
+        </section>
+        <section id="fita" class="fita">
+
+        </section>
+        <section id="alma" class="alma">
+
+        </section>
+        <section id="ladob" class="ladob">
+
+        </section>
+        <section id="contato" class="contato">
+
+        </section>
+    </main>
+
+    <footer>
+        <p data-i18n="p_footer">feito à mão em Curitiba · fim do lado A</p>
+        <button id="rewind" data-i18n="rewind">⏮ rebobinar</button>
+    </footer>
+
+    <script src="js/index.js"></script>
+</body>
+</html>
